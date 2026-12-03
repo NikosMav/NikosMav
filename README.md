@@ -1,28 +1,24 @@
 # Nikos Mavrapidis
 
-Software engineer in Athens, working across backend systems, Linux, automation, and applied AI.
+I'm a software engineer in Athens with a background in embedded networking, industrial software and test automation on Linux. My personal projects focus on search, recommendation and Earth observation.
 
-BSc in Informatics and Telecommunications, National and Kapodistrian University of Athens (NKUA), 2017–2022.
+[Portfolio](https://nikosmav.github.io/) · [LinkedIn](https://www.linkedin.com/in/nikolaos-mavrapidis)
 
-[Personal site](https://nikosmav.github.io/) · [LinkedIn](https://www.linkedin.com/in/nikolaos-mavrapidis)
+## Selected projects
 
-## Retrieval & recommender work
+- **Netflix Catalog Search.** A search like “British gangster series set after the First World War” brings *Peaky Blinders* to first place after reranking. Across 30 held-out queries with model-graded relevance, reranking beat BM25 on 27. [Compare the rankings](https://nikosmav.github.io/netflix-catalog-search/) · [Code and evaluation](https://github.com/NikosMav/netflix-catalog-search)
+- **MovieLens Recommender.** Rate three films to get ten recommendations with explanations. For viewers with an established rating history, the ranker scored 0.202 NDCG@10 on MovieLens 1M, compared with 0.120 for item–item nearest neighbors. [Try the recommender](https://nikosmav-movielens-recommender.streamlit.app/) · [Code and benchmarks](https://github.com/NikosMav/movielens-recommender)
+- **Greece Landscape Colors.** A week on Lesvos made me wonder how closely the colors of Greek Lizard camouflage resemble the landscape. I compared Sentinel-2 observations at 335 locations across two springs and two summers with a published textile standard. The study shows how much variation a national average hides. [Maps, findings and reproducible analysis](https://github.com/NikosMav/greece-landscape-colors)
+- **SciFact Evidence Reader.** Given a scientific claim, the reader looks for a sentence that supports or challenges it and can abstain when evidence is weak. On 300 development claims it returned a sentence for 40, of which 28 matched an expert annotation. [Explore three claims](https://nikosmav.github.io/scifact-hybrid-retrieval/) · [Code and evaluation](https://github.com/NikosMav/scifact-hybrid-retrieval)
 
-- **[Netflix Catalog Search](https://github.com/NikosMav/netflix-catalog-search)**: BM25, dense, hybrid RRF and cross-encoder reranking over a Netflix title catalog; hybrid + rerank reaches nDCG@10 0.7185 on 28 author-labeled queries.
-- **[SciFact Hybrid Retrieval](https://github.com/NikosMav/scifact-hybrid-retrieval)**: BM25, MiniLM and hybrid RRF on BEIR SciFact test; BM25 nDCG@10 0.676 against the published Anserini BM25 baseline of 0.679.
-- **[MovieLens Recommender](https://github.com/NikosMav/movielens-recommender)**: staged recommender on MovieLens with a bootstrap-CI evaluation harness; item–item kNN reaches NDCG@10 0.120 on ml-1m.
+## Products and case studies
 
-## Selected work
+- **Lope.** I co-founded a recruitment CRM with two teammates. Recruiters could describe a role and inspect why each candidate appeared on the shortlist. We ran it with a recruiting-agency partner before pausing the project in 2026. [Product walkthrough](https://nikosmav.github.io/lope-case-study/)
+- **Camelia Wellness Center.** I rebuilt a bilingual website for a spa in Mytilene, including service pricing, appointment requests and deployment on GCP with Cloudflare. [Website](https://www.cameliawellnesscenter.com) · [Case study](https://github.com/NikosMav/camelia-wellness-case-study)
+- **Worthify.** Our hackathon team modeled used-car prices from roughly 69,000 cleaned Greek listings. [Case study](https://github.com/NikosMav/worthify-case-study)
 
-- **[Lope](https://github.com/NikosMav/lope-case-study)** — Co-founder, part-time alongside SoftCom (Oct 2025 – Sep 2026, paused). AI-native recruitment CRM built by a team of three and run in production with a recruiting-agency design partner: explainable vector search, LinkedIn enrichment, interview intelligence, and an MCP server (1,500+ interviews, ~800 AI-sourced candidates). [Case study](https://nikosmav.github.io/lope-case-study/)
-- **[Camelia Wellness Center](https://github.com/NikosMav/camelia-wellness-case-study)** — bilingual wellness site: product design, localization, GCP and Cloudflare. [Live](https://www.cameliawellnesscenter.com)
-- **[Worthify](https://github.com/NikosMav/worthify-case-study)** — team hackathon for used-car valuation on ~90k listings (R² ≈ 0.93, ~10% median error; Nov 2023 – May 2024). Prototype is no longer live.
-- **[Database File Structures](https://github.com/NikosMav/db-file-structures)**: heap files, hash files with overflow chains, and a B+ tree in C. Disk blocks, record storage, splits, and scans, with a reproducible build and regression tests.
-- **[MNIST Vector Search](https://github.com/NikosMav/mnist-vector-search)**: approximate nearest-neighbour search and clustering in C++, plus autoencoder latent-space search. Includes full-dataset benchmarks.
-- **[Ubiquitous Computing thesis](https://github.com/NikosMav/ubiquitous-computing.github.io)**: BSc thesis (NKUA, published Oct 2023); museum exhibit concept, combining desktop scrollytelling, an optional reading version and browser-based computer vision. [PDF](https://pergamos.lib.uoa.gr/uoa/dl/object/3362706/file.pdf)
+## Systems and academic work
 
-This profile contains personal projects, public case studies, tools, and selected academic work.
+I studied Informatics and Telecommunications at the National and Kapodistrian University of Athens (BSc, 2017–2022). My thesis became an interactive exhibit on ubiquitous computing, with a reading version and browser-based computer vision experiments. [Explore the exhibit](https://nikosmav.github.io/ubiquitous-computing.github.io/) · [Thesis PDF](https://pergamos.lib.uoa.gr/uoa/dl/object/3362706/file.pdf)
 
-## Stack
-
-Python · Java / Spring · C/C++ · Robot Framework · Linux · GitLab CI / Jenkins · embeddings / RAG
+Two university projects I revisited cover disk-backed heap files, hash tables and B+ trees in C, and approximate nearest-neighbor search on handwritten digits in C++. [Database File Structures](https://github.com/NikosMav/db-file-structures) · [MNIST Vector Search](https://github.com/NikosMav/mnist-vector-search)
