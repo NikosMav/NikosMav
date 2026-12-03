@@ -1,6 +1,6 @@
 # Nikos Mavrapidis
 
-I'm a software engineer in Athens with a background in embedded networking, industrial software and test automation on Linux. My personal projects focus on search, recommendation and Earth observation.
+I work as a Software Engineer in Space & Earth Observation in Athens, focusing on satellite data discovery. My earlier work covered embedded networking, industrial software and test automation on Linux.
 
 [Portfolio](https://nikosmav.github.io/) · [LinkedIn](https://www.linkedin.com/in/nikolaos-mavrapidis)
 
