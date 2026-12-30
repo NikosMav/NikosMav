@@ -1,24 +1,21 @@
 # Nikos Mavrapidis
 
-I work as a Software Engineer in Space & Earth Observation in Athens, focusing on satellite data discovery. My earlier work covered embedded networking, industrial software and test automation on Linux.
+I'm a software engineer in Athens, working in Earth observation on satellite data discovery. In my own projects I build search and RAG systems and measure whether they help. I started in C and C++ on telecom networking software, then worked in Java and test automation.
 
-[Portfolio](https://nikosmav.github.io/) · [LinkedIn](https://www.linkedin.com/in/nikolaos-mavrapidis)
+[LinkedIn](https://www.linkedin.com/in/nikolaos-mavrapidis)
 
-## Selected projects
+## Search and recommendation
 
-- **Netflix Catalog Search.** A search like “British gangster series set after the First World War” brings *Peaky Blinders* to first place after reranking. Across 30 held-out queries with model-graded relevance, reranking beat BM25 on 27. [Compare the rankings](https://nikosmav.github.io/netflix-catalog-search/) · [Code and evaluation](https://github.com/NikosMav/netflix-catalog-search)
-- **MovieLens Recommender.** Rate three films to get ten recommendations with explanations. For viewers with an established rating history, the ranker scored 0.202 NDCG@10 on MovieLens 1M, compared with 0.120 for item–item nearest neighbors. [Try the recommender](https://nikosmav-movielens-recommender.streamlit.app/) · [Code and benchmarks](https://github.com/NikosMav/movielens-recommender)
-- **Greece Landscape Colors.** A week on Lesvos made me wonder how closely the colors of Greek Lizard camouflage resemble the landscape. I compared Sentinel-2 observations at 335 locations across two springs and two summers with a published textile standard. The study shows how much variation a national average hides. [Maps, findings and reproducible analysis](https://github.com/NikosMav/greece-landscape-colors)
-- **Before and after reading.** Does reading help a small AI model judge scientific claims? A local RAG chat that answers from memory, then again after reading three abstracts. On 188 claims, agreement with expert labels rose from 46% to 76% (always answering "supported": 66%). [Read four conversations](https://nikosmav.github.io/scifact-rag/) · [Code and evaluation](https://github.com/NikosMav/scifact-rag)
+- **Before and after reading.** Does reading help a small AI model judge scientific claims? A local RAG chat answers from memory, then again after reading three abstracts. It matched expert labels on 46% of 188 claims from memory and 76% after reading. Always answering "supported" would get 66%. [Four recorded conversations](https://nikosmav.github.io/scifact-rag/) · [Code and evaluation](https://github.com/NikosMav/scifact-rag)
+- **Netflix Catalog Search.** Six ways to search 7,787 titles by plot, cast or setting. For "British gangster series set after the First World War", reranking brought *Peaky Blinders* from outside the top ten to first. Combined search with reranking beat keyword search on 27 of 30 test queries, with relevance graded by an LLM. [Compare the rankings](https://nikosmav.github.io/netflix-catalog-search/) · [Code and evaluation](https://github.com/NikosMav/netflix-catalog-search)
+- **MovieLens Recommender.** Rate three films and get ten picks with reasons. For viewers with a rating history, the ranker scored 0.202 NDCG@10, against 0.120 for a standard item-based method. New viewers get a separate model that beats a most-popular list from three ratings. [Try it](https://nikosmav-movielens-recommender.streamlit.app/) · [Code and benchmarks](https://github.com/NikosMav/movielens-recommender)
+- **Lope.** A recruitment CRM I co-founded with two others. Recruiters described a role and got a ranked shortlist with reasons for each match. I worked on the recruiter workspace, data access rules and releases, and improved the search engine's skill matching and recall. We ran it with a recruiting agency before pausing in September 2026. [Case study](https://nikosmav.github.io/lope-case-study/)
 
-## Products and case studies
+## Other work
 
-- **Lope.** I co-founded a recruitment CRM with two teammates. Recruiters could describe a role and inspect why each candidate appeared on the shortlist. We ran it with a recruiting-agency partner before pausing the project in 2026. [Product walkthrough](https://nikosmav.github.io/lope-case-study/)
-- **Camelia Wellness Center.** I rebuilt a bilingual website for a spa in Mytilene, including service pricing, appointment requests and deployment on GCP with Cloudflare. [Website](https://www.cameliawellnesscenter.com) · [Case study](https://github.com/NikosMav/camelia-wellness-case-study)
-- **Worthify.** Our hackathon team modeled used-car prices from roughly 69,000 cleaned Greek listings. [Case study](https://github.com/NikosMav/worthify-case-study)
+- **Greece Landscape Colors.** How close are Greek landscapes to the colours of the army's camouflage? I measured 335 places from Sentinel-2 images. Only 6% of the land closely matches any of its three colours. [Interactive map](https://nikosmav.github.io/greece-landscape-colors/) · [Code and method](https://github.com/NikosMav/greece-landscape-colors)
+- **Camelia Wellness Center.** A bilingual website with prices and appointment requests for a family-run spa in Mytilene. [Website](https://www.cameliawellnesscenter.com) · [Case study](https://github.com/NikosMav/camelia-wellness-case-study)
 
-## Systems and academic work
+## University
 
-I studied Informatics and Telecommunications at the National and Kapodistrian University of Athens (BSc, 2017–2022). My thesis became an interactive exhibit on ubiquitous computing, with a reading version and browser-based computer vision experiments. [Explore the exhibit](https://nikosmav.github.io/ubiquitous-computing.github.io/) · [Thesis PDF](https://pergamos.lib.uoa.gr/uoa/dl/object/3362706/file.pdf)
-
-Two university projects I revisited cover disk-backed heap files, hash tables and B+ trees in C, and approximate nearest-neighbor search on handwritten digits in C++. [Database File Structures](https://github.com/NikosMav/db-file-structures) · [MNIST Vector Search](https://github.com/NikosMav/mnist-vector-search)
+BSc in Informatics and Telecommunications, National and Kapodistrian University of Athens (2017–2022). My thesis became an [interactive exhibit on ubiquitous computing](https://nikosmav.github.io/ubiquitous-computing.github.io/). I also keep two coursework projects online, both partly or fully teamwork: [database file structures in C](https://github.com/NikosMav/db-file-structures) and [nearest-neighbour search in C++](https://github.com/NikosMav/mnist-vector-search).
