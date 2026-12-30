@@ -14,6 +14,7 @@ I'm a software engineer in Athens, working in Earth observation on satellite dat
 ## Other work
 
 - **Greece Landscape Colors.** How close are Greek landscapes to the colours of the army's camouflage? I measured 335 places from Sentinel-2 images. Only 6% of the land closely matches any of its three colours. [Interactive map](https://nikosmav.github.io/greece-landscape-colors/) · [Code and method](https://github.com/NikosMav/greece-landscape-colors)
+- **Worthify.** A used-car price estimator for the Greek market, built by our team for the first Greek AI Hackathon (2023–2024). The model learned from about 68,800 car.gr listings, with a median error of about 10% on cars it had not seen. [Case study](https://github.com/NikosMav/worthify-case-study) · [Video](https://www.youtube.com/watch?v=8UKhzsqAUYs)
 - **Camelia Wellness Center.** A bilingual website with prices and appointment requests for a family-run spa in Mytilene. [Website](https://www.cameliawellnesscenter.com) · [Case study](https://github.com/NikosMav/camelia-wellness-case-study)
 
 ## University
