@@ -18,4 +18,4 @@ I'm a software engineer in Athens, working in Earth observation on satellite dat
 
 ## University
 
-BSc in Informatics and Telecommunications, National and Kapodistrian University of Athens (2017–2022). My thesis became an [interactive exhibit on ubiquitous computing](https://nikosmav.github.io/ubiquitous-computing.github.io/). I also keep two coursework projects online, both partly or fully teamwork: [database file structures in C](https://github.com/NikosMav/db-file-structures) and [nearest-neighbour search in C++](https://github.com/NikosMav/mnist-vector-search).
+BSc in Informatics and Telecommunications, National and Kapodistrian University of Athens (2017–2022). My thesis became an [interactive exhibit on ubiquitous computing](https://nikosmav.github.io/ubiquitous-computing.github.io/). Two coursework projects, done mostly in teams: [database file structures in C](https://github.com/NikosMav/db-file-structures) and [nearest-neighbour search in C++](https://github.com/NikosMav/mnist-vector-search).
